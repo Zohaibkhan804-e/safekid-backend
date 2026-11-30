@@ -1,3 +1,4 @@
+import { deviceUsageRouter, parentUsageRouter } from './modules/activity/activity.routes.js';
 import { parentPolicyRouter, deviceRouter } from './modules/policy/policy.routes.js';
 import pairingRoutes from './modules/pairing/pairing.routes.js';
 import authRoutes from './modules/auth/auth.routes.js';
@@ -24,9 +25,15 @@ app.use('/api/v1/devices', pairingRoutes);
 
 // Mount policy routes
 app.use('/api/v1/devices', parentPolicyRouter);
+
 // Mount device routes
 app.use('/api/v1/device', deviceRouter);
 
+// Mount usage routes
+app.use('/api/v1/device', deviceUsageRouter);
+
+// Mount parent usage routes
+app.use('/api/v1/devices', parentUsageRouter);
 
 // 404 handler
 app.use((req, res) => {
