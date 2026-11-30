@@ -1,5 +1,13 @@
-    import app from './app.js';
+import 'dotenv/config';
+import app from './app.js';
 import { pool } from './common/db.js';
+
+const required = ['DATABASE_URL', 'JWT_SECRET'];
+const missing = required.filter((name) => !process.env[name]);
+if (missing.length) {
+  console.error(`Missing environment variables: ${missing.join(', ')}`);
+  process.exit(1);
+}
 
 const PORT = process.env.PORT || 3000;
 

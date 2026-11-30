@@ -8,6 +8,8 @@ import helmet from 'helmet';
 import cors from 'cors';
 
 const app = express();
+// trust X-Forwarded-* headers (for Heroku, Cloudflare, etc.)
+app.set('trust proxy', 1); 
 
 app.use(helmet());
 app.use(cors());
