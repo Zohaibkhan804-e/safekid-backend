@@ -8,7 +8,7 @@ Single Node.js/Express backend with PostgreSQL. This document is the contract be
 
 | Item | Value |
 |---|---|
-| Base URL (local) | `http://localhost:3000/api/v1` |
+| Base URL (local) | `https://safekid-backend-2bhg.onrender.com/api/v1` |
 | Base URL (Android emulator) | `http://10.0.2.2:3000/api/v1` |
 | Base URL (real phone, same Wi-Fi) | `http://<PC IPv4>:3000/api/v1` |
 | Base URL (deployed) | `TBD` (will be sent after deployment) |
